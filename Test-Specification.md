@@ -10,4 +10,17 @@ Here is the place where you could find:
 ### Test case 
 Keys (configuration items) here are common to ALL test cases. They should be configured at the root level of each test case.
 
-#### testCaseName
+##### testCaseName
+Type: `String`
+
+Define name of a test case.
+
+##### testCaseDescription
+Type: `String`
+
+Description text for a test case.
+
+##### url
+Type: `String`
+
+Define the application URL. Need the full path including protocol (e.g. http/https).
