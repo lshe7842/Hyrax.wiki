@@ -10,6 +10,9 @@ Here is the place where you could find:
 A test specification is in fact a JSON object. It contains information identifying the current test case, url of application to be tested, and the most important two: actions and assertions. Configuration is done through setting ```value``` on ```key``` provided by Hyrax OOTB.
 
 ### Common keys
+Keys listed here are applicable for both ```test case``` and ```action```.
+
+##### 
 
 ### Test case specific keys
 Keys listed here are ONLY applicable for test case such that they should ONLY appear at the root level of each test case. Setting these keys within ```action``` will not have any effects.
