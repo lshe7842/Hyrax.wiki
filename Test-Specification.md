@@ -31,3 +31,8 @@ Description text for a test case.
 Type: `String`
 
 Define the application URL. Need the full path including protocol (e.g. http/https).
+
+##### signalOk - **TC**,**AA**
+Type: `String`
+
+Define the page element which should exist in the DOM tree in order to consider an action as 'completed successfully'. Value for this key should be a valid CSS3 selector. Basically, CasperJS will keep pulling for this page element until it exists in the current DOM tree.
