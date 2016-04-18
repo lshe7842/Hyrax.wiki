@@ -9,27 +9,25 @@ Here is the place where you could find:
 ### Structure
 A test specification is in fact a JSON object. It contains information identifying the current test case, url of application to be tested, and the most important two: actions and assertions. Configuration is done through setting ```value``` on ```key``` provided by Hyrax OOTB.
 
-### Common keys
-Keys listed here are applicable for both ```test case``` and ```action```.
+### Keys
+There are three types of keys. Let's denote them using below symbols.
+* **TC** - Keys that can appear at the root of a test case;
+* **AT** - Keys that can appear within each ```action```;
+* **AA** - Keys that can appear within ```after``` object within ```action```;
 
-##### 
+Below is the list of all supported keys with symbols defined above indicating where the can be used.
 
-### Test case specific keys
-Keys listed here are ONLY applicable for test case such that they should ONLY appear at the root level of each test case. Setting these keys within ```action``` will not have any effects.
-
-##### testCaseName
+##### testCaseName - **TC**
 Type: `String`
 
 Define name of a test case.
 
-##### testCaseDescription
+##### testCaseDescription - **TC**
 Type: `String`
 
 Description text for a test case.
 
-##### url
+##### url - **TC**
 Type: `String`
 
 Define the application URL. Need the full path including protocol (e.g. http/https).
-
-### Action specific keys
